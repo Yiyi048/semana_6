@@ -1,0 +1,20 @@
+Tener un sistema ordenado sirve para que
+las quejas o reportes de la gente no se
+pierdan en el desorden. Si cada ciudadano
+envía la información como quiere, ya sea
+con textos larguísimos o mensajes
+incompletos, los encargados de la
+plataforma perderían demasiado tiempo
+leyendo y organizando todo a mano.
+Cuando los datos llegan de forma
+estructurada, por ejemplo a través de un
+formulario con casillas específicas, la
+plataforma puede procesar y clasificar el
+problema de manera automática. Esto ayuda
+a que el sistema identifique rápido qué es
+lo más urgente, evite reportes repetidos y
+envíe la información directo a las
+personas que pueden solucionarlo. En
+resumen, ayuda a que los problemas de la
+comunidad se atiendan mucho más rápido y
+de forma eficiente.

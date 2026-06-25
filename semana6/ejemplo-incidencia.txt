@@ -1,0 +1,6 @@
+{
+  "tipo": "Calle en mal estado",
+  "descripcion": "Se reporta un hueco de gran tamaño en la calle principal que representa un peligro para los vehículos."
+}
+respuesta:
+{"mensaje":"Incidencia registrada","tipo":"Calle en mal estado","descripcion":"Se reporta un hueco de gran tamaño en la calle principal que representa un peligro para los vehículos."}

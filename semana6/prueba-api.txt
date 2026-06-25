@@ -1,0 +1,4 @@
+Para probar el servidor, utilicé el comando curl en una nueva sesión de Termux para enviar una solicitud POST. Al verificar la respuesta, el sistema indicó que los datos fueron recibidos correctamente, devolviendo un JSON con el estado 'Datos recibidos', el nombre 'Angie' y el mensaje 'Hola comunidad'
+
+ curl -X POST http://localhost:3000/registro -H "Content-Type: application/json" -d '{"nombre":"Angie", "mensaje":"Hola comunidad"}'
+{"estado":"Datos recibidos","nombre":"Angie","mensaje":

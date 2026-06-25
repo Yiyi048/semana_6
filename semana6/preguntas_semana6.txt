@@ -1,0 +1,8 @@
+1. ¿Qué es JSON?
+Respuesta: B. Un formato de intercambio de datos usado entre aplicaciones
+2. ¿Qué permite express.json()?
+Respuesta: B. Permitir leer datos en formato JSON en las peticiones POST y PUT
+3. ¿Dónde se encuentran los datos enviados en formato JSON en una petición POST?
+Respuesta: B. req.body
+4. ¿Qué formato tiene un objeto JSON válido?
+Respuesta: C. {"nombre": "Juan", "edad": 25} 
